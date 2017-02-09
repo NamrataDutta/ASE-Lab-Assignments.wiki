@@ -15,3 +15,8 @@ Login screen after logging with Facebook
 
 Navigating to Mashup screen
 [[https://github.com/NamrataDutta/ASE-Lab-Assignments/blob/master/Assignment3/Documentation/mashup%20screen.PNG]]
+
+
+JSLint
+[[https://github.com/NamrataDutta/ASE-Lab-Assignments/blob/master/Assignment3/Documentation/jslint1.PNG]]
+[[https://github.com/NamrataDutta/ASE-Lab-Assignments/blob/master/Assignment3/Documentation/jslint2.PNG]]
