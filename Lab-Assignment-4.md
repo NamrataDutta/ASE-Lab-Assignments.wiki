@@ -18,6 +18,13 @@
 
 [[https://github.com/NamrataDutta/ASE-Lab-Assignments/blob/master/Assignment4/Documentation/Search%20in%20Maps.png]]
 
+**Logout Button- Logs out and comes to Login Activity**
+
+[[https://github.com/NamrataDutta/ASE-Lab-Assignments/blob/master/Assignment4/Documentation/After%20Logout.png]]
+
+
+
+
 
 
 
