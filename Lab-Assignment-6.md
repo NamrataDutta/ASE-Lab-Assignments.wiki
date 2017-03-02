@@ -5,11 +5,14 @@
 We need to first import the android packages like common, commonwidget, sdk-audio to our android studio new project.
 
 * The Video Application shows the video playing with spatial audio
+
 [[https://github.com/NamrataDutta/ASE-Lab-Assignments/blob/master/Assignment6/Documentation/VR%20screen.png]]
 
 * The cardboard view of the video with spatial audio
 
-[[https://github.com/NamrataDutta/ASE-LabAssignments/blob/master/Assignment6/Documentation/Video%20with%20spatial%20audio.png]]
+https://github.com/NamrataDutta/ASE-Lab-Assignments/blob/master/Assignment6/Documentation/Spatial%20audio%20video%202.png
+
+
 
 * The game is a treasure hunt game to locate the cube
 
