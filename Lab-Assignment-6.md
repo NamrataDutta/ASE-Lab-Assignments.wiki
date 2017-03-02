@@ -10,7 +10,7 @@ We need to first import the android packages like common, commonwidget, sdk-audi
 
 * The cardboard view of the video with spatial audio
 
-https://github.com/NamrataDutta/ASE-Lab-Assignments/blob/master/Assignment6/Documentation/Spatial%20audio%20video%202.png
+[[https://github.com/NamrataDutta/ASE-Lab-Assignments/blob/master/Assignment6/Documentation/Spatial%20audio%20video%202.png]]
 
 
 
