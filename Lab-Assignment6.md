@@ -9,7 +9,9 @@ We need to first import the android packages like common, commonwidget, sdk-audi
 Created a maps application which on a click of a button will give the current location of the user.
 
 * Installation of app
+
 [[https://github.com/NamrataDutta/ASE-Lab-Assignments/blob/master/Assignment6/Documentation/Installed%20app.png]]
+
 
 * First screen of app
 
