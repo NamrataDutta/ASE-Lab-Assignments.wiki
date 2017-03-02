@@ -4,6 +4,17 @@
 ### A 360 degree Virtual reality application
 We need to first import the android packages like common, commonwidget, sdk-audio to our android studio new project.
 
+* The Video Application shows the video playing with spatial audio
+[[https://github.com/NamrataDutta/ASE-Lab-Assignments/blob/master/Assignment6/Documentation/VR%20screen.png]]
+
+* The cardboard view of the video with spatial audio
+
+[[https://github.com/NamrataDutta/ASE-LabAssignments/blob/master/Assignment6/Documentation/Video%20with%20spatial%20audio.png]]
+
+* The game is a treasure hunt game to locate the cube
+
+[[https://github.com/NamrataDutta/ASE-Lab-Assignments/blob/master/Assignment6/Documentation/TreasureHunt2.png]]
+
 
 ## Question2: An application for smart watch. 
 Created a maps application which on a click of a button will give the current location of the user.
