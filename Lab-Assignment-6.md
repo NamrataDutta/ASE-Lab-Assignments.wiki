@@ -19,7 +19,7 @@ We need to first import the android packages like common, commonwidget, sdk-audi
 [[https://github.com/NamrataDutta/ASE-Lab-Assignments/blob/master/Assignment6/Documentation/TreasureHunt2.png]]
 
 
-## Question2: An application for smart watch. 
+# Question2: An application for smart watch. 
 Created a maps application which on a click of a button will give the current location of the user.
 
 * Installation of app
