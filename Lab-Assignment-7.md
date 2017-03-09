@@ -74,5 +74,7 @@ This has been achieved by using Karma and Jasmine framework.
 
 *Test cases
 
+[[https://github.com/NamrataDutta/ASE-Lab-Assignments/blob/master/Assignment7/Documentation/test%20cases.JPG]]
+
 
 
