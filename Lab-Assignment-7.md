@@ -72,4 +72,7 @@ This has been achieved by using Karma and Jasmine framework.
 
 [[https://github.com/NamrataDutta/ASE-Lab-Assignments/blob/master/Assignment7/Documentation/karma%20result.JPG]]
 
+*Test cases
+
+
 
