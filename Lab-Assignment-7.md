@@ -1,0 +1,1 @@
+# Creation of application using Ionic framework
