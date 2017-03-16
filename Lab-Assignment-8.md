@@ -21,7 +21,7 @@
 
 [[https://github.com/NamrataDutta/ASE-Lab-Assignments/blob/master/Assignment8/Documentation/image%20search%20mashup%20after%20search.JPG]]
 
-#Screenshots of android mobile deployment
+# Screenshots of android mobile deployment
 
 ## * App installed with custom icon
 
