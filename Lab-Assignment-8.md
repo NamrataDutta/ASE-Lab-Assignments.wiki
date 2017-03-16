@@ -21,3 +21,49 @@
 
 [[https://github.com/NamrataDutta/ASE-Lab-Assignments/blob/master/Assignment8/Documentation/image%20search%20mashup%20after%20search.JPG]]
 
+#Screenshots of android mobile deployment
+
+## * App installed with custom icon
+
+[[https://github.com/NamrataDutta/ASE-Lab-Assignments/blob/master/Assignment8/Documentation/App%20logo.png]]
+
+## * Splash Screen with custom image
+
+[[https://github.com/NamrataDutta/ASE-Lab-Assignments/blob/master/Assignment8/Documentation/Splashscreen.png]]
+
+## * Login Screen with in app browser link
+
+[[https://github.com/NamrataDutta/ASE-Lab-Assignments/blob/master/Assignment8/Documentation/login-phone.png]]
+
+## * Webpage navigation
+
+[[https://github.com/NamrataDutta/ASE-Lab-Assignments/blob/master/Assignment8/Documentation/inapp-phone.JPG]]
+
+## * Battery status of the phone
+
+[[https://github.com/NamrataDutta/ASE-Lab-Assignments/blob/master/Assignment8/Documentation/batterystatus.png]]
+
+## * Battery status shown while charging
+
+[[https://github.com/NamrataDutta/ASE-Lab-Assignments/blob/master/Assignment8/Documentation/battery%20charging.png]]
+
+## Mashup screen after login
+
+[[https://github.com/NamrataDutta/ASE-Lab-Assignments/blob/master/Assignment8/Documentation/image%20mashup%20phone%20after%20search%20-final.JPG]]
+
+## Grade performance of webpage by YSlow
+
+[[https://github.com/NamrataDutta/ASE-Lab-Assignments/blob/master/Assignment8/Documentation/login-yslow.JPG]]
+
+## Code used for the Battery Plugin
+
+[[https://github.com/NamrataDutta/ASE-Lab-Assignments/blob/master/Assignment8/Documentation/code%20for%20plugin.png]]
+
+## Splash screen delay
+
+[[https://github.com/NamrataDutta/ASE-Lab-Assignments/blob/master/Assignment8/Documentation/splash%20screen%20delay.png]]
+
+
+
+
+
