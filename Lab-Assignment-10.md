@@ -31,7 +31,7 @@
 
 ## Updating Details of the database
 
-[[]]
+[[https://github.com/NamrataDutta/ASE-Lab-Assignments/blob/master/Assignment10/Documentation/update-read.JPG]]
 
 ## Updated message in browser
 
