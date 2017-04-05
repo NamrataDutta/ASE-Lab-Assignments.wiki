@@ -27,21 +27,42 @@
 
 ## Read details in nodejs terminal
 
-[[]]
+[[https://github.com/NamrataDutta/ASE-Lab-Assignments/blob/master/Assignment10/Documentation/database%20details%20in%20terminal.JPG]]
 
 ## Updating Details of the database
 
+[[]]
+
 ## Updated message in browser
+
+[[https://github.com/NamrataDutta/ASE-Lab-Assignments/blob/master/Assignment10/Documentation/update.JPG]]
 
 ## Details updated in MongoDB
 
+[[https://github.com/NamrataDutta/ASE-Lab-Assignments/blob/master/Assignment10/Documentation/mlab%20update.JPG]]
+
 ## Deletion of details in application
+
+[[https://github.com/NamrataDutta/ASE-Lab-Assignments/blob/master/Assignment10/Documentation/delete%20in%20app.JPG]]
 
 ## Deletion message in browser
 
+[[https://github.com/NamrataDutta/ASE-Lab-Assignments/blob/master/Assignment10/Documentation/deleted.JPG]]
+
 ## Deleted from MongoDB
 
+[[https://github.com/NamrataDutta/ASE-Lab-Assignments/blob/master/Assignment10/Documentation/mlab-delete.JPG]]
+
+## Deletion from data
+
+[[https://github.com/NamrataDutta/ASE-Lab-Assignments/blob/master/Assignment10/Documentation/delete%20screen.JPG]]
+
 ## AWS deployment
+
+[[https://github.com/NamrataDutta/ASE-Lab-Assignments/blob/master/Assignment10/Documentation/aws%20output.JPG]]
+
+# AWS Link
+Sample-env.deqxhxab6d.us-west-2.elasticbeanstalk.com 
 
 
 
