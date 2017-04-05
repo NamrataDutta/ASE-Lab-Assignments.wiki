@@ -55,10 +55,10 @@
 
 ## AWS deployment
 
-[[https://github.com/NamrataDutta/ASE-Lab-Assignments/blob/master/Assignment10/Documentation/aws%20output.JPG]]
+[[https://github.com/NamrataDutta/ASE-Lab-Assignments/blob/master/Assignment10/Documentation/tomcat.JPG]]
 
 # AWS Link
-Sample-env.deqxhxab6d.us-west-2.elasticbeanstalk.com 
+http://sample-env-4.gmwgywn2sj.us-west-2.elasticbeanstalk.com/
 
 
 
