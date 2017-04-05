@@ -33,10 +33,6 @@
 
 [[https://github.com/NamrataDutta/ASE-Lab-Assignments/blob/master/Assignment10/Documentation/update-read.JPG]]
 
-## Updated message in browser
-
-[[https://github.com/NamrataDutta/ASE-Lab-Assignments/blob/master/Assignment10/Documentation/update.JPG]]
-
 ## Details updated in MongoDB
 
 [[https://github.com/NamrataDutta/ASE-Lab-Assignments/blob/master/Assignment10/Documentation/mlab%20update.JPG]]
